@@ -1,5 +1,5 @@
 # Rationale 
-This page collects information on usability of Autospotting for AWS managed services as detailed in #ticket.
+This page collects information on usability of Autospotting for AWS managed services as detailed in https://github.com/cristim/autospotting/issues/281 .
 
 # Requirements
 There are a number of requirements limiting the feasibility and value of this approach, some of which are listed below. The bold parts represent the matching table column.
