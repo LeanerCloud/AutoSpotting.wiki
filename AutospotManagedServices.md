@@ -15,6 +15,7 @@ There are a number of requirements limiting the feasibility and value of this ap
 | EMR Flink | ?     | ?            | Possible          | -              | [1,2]        |
 | EMR Spark | ?     | ?            | Possible          | -              | [3]          |
 | Batch     | ?     | ?            | Possible          | -              | [4]          |
+| BeanStalk | Y     | Y            | ?                 | -              | @cristim     |
 ...add me
 
 ## References: 
